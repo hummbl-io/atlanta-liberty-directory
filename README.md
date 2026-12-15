@@ -43,3 +43,7 @@ Expanded research is organized in [docs/EVENTS.md](docs/EVENTS.md), [docs/CONTAC
 - Event dates and venues can change; confirm before attending.
 - Prefer official LP Georgia or affiliate pages when Meetup listings conflict.
 - Last checked: 2026-07-23.
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
